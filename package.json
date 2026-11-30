@@ -1,0 +1,1 @@
+{"description":"6-hour Solana memecoin paper-trading bot for the make.fun agent.fun replay — dip entries plus capped guardrail probes","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"dip-runner","private":true,"type":"module","version":"1.0.0"}
